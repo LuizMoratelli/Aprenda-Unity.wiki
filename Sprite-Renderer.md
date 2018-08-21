@@ -10,8 +10,10 @@
   * `Continuous` repete a imagem n vezes;
   * `Adaptive` ajusta a imagem para ficar semelhante à original.
 
-`Sorting Layer` define a camada de renderização. <br />
-`Order in Layer` define a ordem de renderização em relação a camada. <br />
+`Sorting Layer` define a camada de renderização. A mais abaixo prevalece, prevalece a `Order in Layer`.<br />
+`Order in Layer` define a ordem de renderização em relação a camada. O valor maior prevalece<br />
+`Mask Interaction` define se um objeto é visível dentro ou fora da máscara.
+
 ***
 
 ### **Invertendo personagem 2D**
