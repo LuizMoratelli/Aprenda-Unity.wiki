@@ -1,4 +1,4 @@
-### **Definindo e exibindo informações:**
+### **Manipulando o componente:**
 ```c#
 // Define o nome do objeto
 this.gameObject.name = "Nome do Objeto";
