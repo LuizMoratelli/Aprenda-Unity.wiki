@@ -16,10 +16,53 @@
 
 ***
 
+### **Manipulando o componente**
+```c#
+// É obrigatório inicializar esse componente para manipulá-lo
+private SpriteRenderer spriteRenderer;
+public Color[] corSprite;
+public Material materialSprite;
+
+void Start () {
+    // Captura o componente desejado
+    spriteRenderer = GetComponent<SpriteRenderer>();
+
+    // Define a cor para uma pré-definida
+    spriteRenderer.color = Color.blue;
+    // Define a cor para uma cor específica (R, G, B, A)
+    spriteRenderer.color = new Color(255, 255, 0, 1);
+    // Define a cor para uma cor escolhida no inspector
+    spriteRenderer.color = corSprite[0];
+
+    // Define a propriedade flipX
+    spriteRenderer.flipX = true;
+
+    // Define o material
+    spriteRenderer.material = materialSprite;
+
+    // Define o Draw Mode
+    spriteRenderer.drawMode = SpriteDrawMode.Tiled;
+
+    // Define a Sorting Layer
+    spriteRenderer.sortingLayerName = "frente";
+
+    // Define o Order in Layer
+    spriteRenderer.sortingOrder = 10;
+
+    // Define a Mask Interaction 
+    spriteRenderer.maskInteraction = SpriteMaskInteraction.VisibleInsideMask;
+
+    // Desativa o componente
+    spriteRenderer.enabled = false;
+}
+```
+
+***
+
 ### **Invertendo personagem 2D**
 Maneiras:
 1. Incrementando 180 graus na posição desejada. Problema: fará com que a luz não funcione corretamente, devido a "normal";
 2. Efetuando o flip do componente "Sprite Render". Problema: quando utiliza-se itens como armas;
 3. Multiplicando -1 na escala da posição desejada.
-***
 
+***
