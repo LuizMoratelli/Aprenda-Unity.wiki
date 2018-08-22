@@ -4,3 +4,4 @@ Páginas:
 
 * [**Transform**](https://github.com/LuizMoratelli/Aprenda-Unity/wiki/Transform)
 * [**Sprite Renderer**](https://github.com/LuizMoratelli/Aprenda-Unity/wiki/Sprite-Renderer)
+* [**Script Interaction**](https://github.com/LuizMoratelli/Aprenda-Unity/wiki/Script-Interaction)
