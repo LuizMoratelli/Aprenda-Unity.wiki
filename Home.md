@@ -7,3 +7,4 @@ Páginas:
 * [**Script Interaction**](https://github.com/LuizMoratelli/Aprenda-Unity/wiki/Script-Interaction)
 * [**Compressão de Sprites**](https://github.com/LuizMoratelli/Aprenda-Unity/wiki/Compress%C3%A3o-de-Sprites)
 * [**Camera**](https://github.com/LuizMoratelli/Aprenda-Unity/wiki/Camera)
+* [**Event Function**](https://github.com/LuizMoratelli/Aprenda-Unity/wiki/Event-Function)
