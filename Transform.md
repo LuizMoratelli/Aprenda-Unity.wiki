@@ -24,3 +24,11 @@ print(this.gameObject.tag);
 // Desativa o objeto
 this.gameObject.SetActive(false);
 ```
+
+***
+### **Propriedades**
+* ``
+* ``
+* ``
+* ``
+* ``
