@@ -27,8 +27,16 @@ this.gameObject.SetActive(false);
 
 ***
 ### **Propriedades**
-* ``
-* ``
-* ``
-* ``
-* ``
+
+* `Position` define a posição tridimensional do objeto.
+* `Rotation` define a rotação tridimensional do objeto.
+* `Scale` define a escala tridimensional do objeto.
+
+***
+
+### **Propriedades do Objeto**
+
+* `Name` define o nome do objeto.
+* `isEnabled` define se o objeto está ativo ou não.
+* `Tag` define a tag do objeto, utilizado em colisões.
+* `Layer` define a layer do objeto, utilizado em colisões e luz.
