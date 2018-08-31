@@ -36,3 +36,16 @@ Para garantir uma maior compatibilidade com as placas de vídeo deve-se utilizar
   * `Bilinear` define que a curta distância terá uma baixa qualidade, para demais jogos;
   * `Point (No Filter)` define que não será feita suavização dos pixels, para Pixel Arts. 
   * `Trilinear` semelhante ao `Bilinear` porém com uma maior distância.
+
+***
+
+### **SpriteSheets**
+* `Pivot` é o ponto de referência para questões como distância e rotação de determinado sprite. O `Pivot` pode ser colocado em qualquer parte do Sprite, da forma como for desejado <br />
+É possível recortar um SpriteSheet de 3 formas:
+1. `Automatic` desta maneira o corte será feito de forma inteligente.
+2. `Grid By Cell Size` desta maneira o corte será feito de acordo com o tamanho de célula definido.
+3. `Grid By Cell Count` desta maneira o corte será feito de acordo com a quantidade de linhas e colunas.
+
+Referências:
+![Pivot](https://i.imgur.com/gb9Al1v.png)
+![Slice](https://i.imgur.com/gYiUxhE.png)
