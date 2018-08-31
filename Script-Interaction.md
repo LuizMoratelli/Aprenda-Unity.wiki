@@ -85,5 +85,21 @@ public class objetoB : MonoBehaviour {
 }
 ```
 Obs.: Nesse caso os atributos mutáveis precisam ser obrigatoriamente`public`. <br />
+5. Properties 
+```C#
+public class Player : MonoBehaviour {
+
+    public float speed { get; set ;}
+}
+
+public class _GameController: MonoBehaviour {
+
+    public Player player;
+
+    void Start () {
+        player.speed = 3;
+    }
+}
+``` 
 
 ***
