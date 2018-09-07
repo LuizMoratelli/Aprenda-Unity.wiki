@@ -20,3 +20,45 @@ Para utilização destes componentes será necessário criar um Material, para S
 ### **Configurando as Nuvens**
 Para configurar as nuvens devem ser seguidos os mesmos passos de configuração da montanha.
 ![](https://i.imgur.com/Qgp4rra.png)
+
+### **Criando o Script de Movimentação do Fundo**
+```C#
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class moveOffset : MonoBehaviour {
+    // Definição dos componentes
+    private MeshRenderer _meshRenderer;
+    private Material _material;
+    private Texture _texture;
+
+    // Controladores privados
+    private float offset; // Rotação atual do Material
+    private float divisor = 1000; // Divisor para decrescer a velocidade de movimentação
+
+    // Definição das variáveis com valores padrões
+    public float offsetIncrement = 1; // Incremento da rotação do material por update
+    public string sortingLayer = "Background"; // Nome da Layer que o Objeto ficará
+    public int orderInLayer = 0; // Ordem da layer que o objeto ficará
+
+    void Start () {
+         // Definindo da layer do objeto
+	_meshRenderer = GetComponent<MeshRenderer>();
+        _meshRenderer.sortingLayerName = sortingLayer;
+        _meshRenderer.sortingOrder = orderInLayer;
+
+        _material = _meshRenderer.material; // Material atual do objeto
+
+        divisor = 1/divisor; // Inverte o valor pois o processamento de multiplicação é mais barato
+    }
+	
+    void FixedUpdate () {
+        // Incrementa a adição da rotação
+        offset += (offsetIncrement * divisor);
+
+        // Define a rotação da textura principal
+        _material.SetTextureOffset("_MainTex", new Vector2(offset, 0));
+    }
+}
+```
