@@ -30,8 +30,8 @@ Utilizado para criar ações clicáveis no jogo.
 Necessário utilizar a dependência `UnityEngine.UI`. <br />
 
 ### **Alterando valor do texto via script**
-``C#
+```C#
 public Text scoreText;
 
 scoreText.text = "Score";
-``
+```
