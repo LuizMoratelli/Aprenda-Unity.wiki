@@ -1,6 +1,7 @@
 ### **Canvas**
 Quando for trabalhado com Canvas é preciso manter o Aspect Rate que será utilizado (16:9).<br />
 A ordem de exibição de cada componente do Canvas é decidida de acordo com a ordem dos filhos do objeto Canvas, sendo que o mais de cima será o primeiro a ser renderizado, ficando em baixo dos demais.<br />
+Pode-se excluir o EventSystem, se e somente se, não houverem quaisquer eventos no canvas (botões, sliders, etc.).<br />
 Adicionando um canvas na cena. <br />
 ![](https://i.imgur.com/Robw9I3.png) <br />
 
@@ -24,3 +25,13 @@ Através delas é possível definir qual será a base dos cálculos de posição
 
 ### **Button**
 Utilizado para criar ações clicáveis no jogo.
+
+### **Text**
+Necessário utilizar a dependência `UnityEngine.UI`. <br />
+
+### **Alterando valor do texto via script**
+``C#
+public Text scoreText;
+
+scoreText.text = "Score";
+``
