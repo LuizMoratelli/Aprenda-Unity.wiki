@@ -10,3 +10,9 @@
 3. Abrir a tela de `Animation`, `Window` >> `Animation` >> `Animation`.
 4. Criar um novo clipe.
 5. Incluir os Sprites desejados para a animação e definir o `Samples`, quantidades de quadros por segundo da animação.
+
+### **Transição entre as Animações**
+1. Desmarcar a opção `Has Exit Time` (caso a animação possa ser trocada antes de terminar, + pulo, - dano)
+2. Zerar o valor `Transition Duration` para que não haja tempo de transição entre as animações.
+
+![](https://i.imgur.com/elpDhAu.png)
