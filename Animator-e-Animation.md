@@ -16,3 +16,9 @@
 2. Zerar o valor `Transition Duration` para que não haja tempo de transição entre as animações.
 
 ![](https://i.imgur.com/elpDhAu.png)
+
+### **Usando Any State**
+Ao realizar uma transição de `any state` para alguma outra animação é imprescindível a necessidade de desmarcar a opção `Can Transition To Self`. Para garantir que a animação não ficará em looping.
+
+### **Blend Tree**
+Uma árvore de animações deve ser utilizada para conter um conjunto de animações, por exemplo pular e cair, que são ativadas por um criterio inicial igual, não estar colidindo com o chão, e que tem um criterio de diferença, no caso a velocaidade em Y.
