@@ -28,3 +28,12 @@ public class playerMovement : MonoBehaviour {
 3. Definir um valor inicial para `speed`.
 
 ***
+### BugFix: velocidade dobrada ao movimento na diagonal
+
+```C#
+movementInput.Normalize();
+//Ou
+_rb.velocity = (movementInput * speed).normalized;
+```
+
+Referência: https://answers.unity.com/questions/460263/getting-rid-of-double-movement-speed.html
